@@ -8,13 +8,19 @@ Validated end-to-end on a fresh `standard` install: the recipe applies with
 zero warnings and every demo page (nodes and Canvas pages) renders. See the
 repository-root README for the quick start.
 
+## Requirements
+
+Drupal 11.5 or a later 11.x, and Jarvis 4.8.4 or later. The recipe installs core's
+`text_with_summary` module, which exists only in 11.5+ and was removed in
+Drupal 12. Its component config matches theme 4.8.4.
+
 ## What it does
 
 - **Installs the Jarvis theme** and sets it as the default; applies the theme
   settings (colours, fonts, sizes, logo). Claro becomes the admin theme and
   content is edited in it, like the standard profile.
 - **Canvas, fully wired**: canvas + canvas_field_component, component config
-  for the theme's 21 SDCs and the block/views components the library folders
+  for the theme's 24 SDCs and the block/views components the library folders
   use, content templates for the Blog, Basic and News content types, page regions, 5
   reusable patterns, and the custom `jarvis_canvas` glue
   module. Component folders are organised by `jarvis_canvas` on every cache
